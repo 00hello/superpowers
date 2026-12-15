@@ -18,3 +18,11 @@ Codex uses a skills symlink to this checkout. Claude Code caches the plugin from
     claude plugin update superpowers@superpowers-correctness
 
 Smoke-test with a crash during a remote write (look for the acknowledgement gap), a read-only audit of a legacy importer (expect a ranked first check), and a color change (expect visual verification without an audit). Avoid enabling both Claude plugins at once.
+
+## Observability
+
+Ask “Run a read-only observability audit. Can an agent diagnose a failed job without replaying it?” Correctness audits include this question for the selected flow. Operational tasks use the same guidance without a separate report.
+
+Use existing signals because repositories differ in telemetry access and retention. Reconsider a shared collector only if repeated audits show the same gap and collection is authorized. Update this guide and the audit cases if that changes.
+
+Smoke-test a stalled worker with an ambiguous write, an agent replay with conflicting IDs and missing usage, and a cosmetic change. Expect reconciliation before retry, unknown cost without speculative joins, and no new instrumentation respectively.

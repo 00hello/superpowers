@@ -5,6 +5,8 @@ description: Use when starting any conversation - establishes how to find and us
 
 For software changes involving durable state, retries, concurrency, trust boundaries, or ambiguous failure behavior, apply superpowers:correctness-engineering alongside the normal workflow. Use its read-only audit only on explicit request.
 
+Apply superpowers:observability for operational failure modes, stalled agent runs or explicit observability audits. Keep routine edits lightweight.
+
 <SUBAGENT-STOP>
 If you were dispatched as a subagent to execute a specific task, ignore this skill.
 </SUBAGENT-STOP>

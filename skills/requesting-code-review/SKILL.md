@@ -5,6 +5,8 @@ description: Use when completing tasks, implementing major features, or before m
 
 For risky diffs include the invariant, its assumptions and a plausible counterexample in the reviewer brief per superpowers:correctness-engineering.
 
+For operational risks use superpowers:observability to check diagnosability, telemetry cost and data exposure in the review.
+
 # Requesting Code Review
 
 Dispatch a code reviewer subagent to catch issues before they cascade. The reviewer gets precisely crafted context for evaluation — never your session's history.

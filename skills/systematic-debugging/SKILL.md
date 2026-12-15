@@ -5,6 +5,8 @@ description: Use when encountering any bug, test failure, or unexpected behavior
 
 After isolating the cause, apply superpowers:correctness-engineering for recurring or consequential failures. Look for the copied pattern. Prefer a safer interface or focused regression check. Keep unrelated cleanup out of scope.
 
+For runtime failures or stalled agent loops use superpowers:observability. Trace the last confirmed step before retrying or changing code.
+
 # Systematic Debugging
 
 ## Overview

@@ -5,6 +5,8 @@ description: "You MUST use this before any creative work - creating features, bu
 
 For risky software changes use superpowers:correctness-engineering. Include the invariant, a failure scenario and what must stay unchanged in the existing design. Prefer an API that makes the failure impossible.
 
+For consequential runtime changes use superpowers:observability to identify how an agent could distinguish success from silent failure.
+
 # Brainstorming
 
 You are very good at building. You build what you believe your human

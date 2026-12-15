@@ -5,6 +5,8 @@ description: Use when about to claim work is complete, fixed, or passing, before
 
 For risky changes apply superpowers:correctness-engineering. Match fresh evidence to each invariant. Distinguish simulated behavior from the real boundary and disclose remaining assumptions.
 
+For operational claims use superpowers:observability. Compare sanitized runtime evidence against the expected outcome and disclose blind spots.
+
 # Verification Before Completion
 
 ## Overview

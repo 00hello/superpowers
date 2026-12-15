@@ -5,6 +5,8 @@ description: Use when implementing any feature or bugfix, before writing impleme
 
 For risky changes use superpowers:correctness-engineering to choose the smallest discriminating test. Exercise an invariant across relevant inputs or operation sequences. Confirm failure for the intended reason and preserve a valid neighboring case.
 
+For diagnostic changes use superpowers:observability to test correlation and redaction on a failure and a healthy control.
+
 # Test-Driven Development (TDD)
 
 ## Overview
