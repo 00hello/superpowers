@@ -3,6 +3,8 @@ name: test-driven-development
 description: Use when implementing any feature or bugfix, before writing implementation code
 ---
 
+For risky changes use superpowers:correctness-engineering to choose the smallest discriminating test. Exercise an invariant across relevant inputs or operation sequences. Confirm failure for the intended reason and preserve a valid neighboring case.
+
 # Test-Driven Development (TDD)
 
 ## Overview

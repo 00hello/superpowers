@@ -3,6 +3,8 @@ name: systematic-debugging
 description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
 ---
 
+After isolating the cause, apply superpowers:correctness-engineering for recurring or consequential failures. Look for the copied pattern. Prefer a safer interface or focused regression check. Keep unrelated cleanup out of scope.
+
 # Systematic Debugging
 
 ## Overview

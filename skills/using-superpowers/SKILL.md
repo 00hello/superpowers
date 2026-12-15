@@ -3,6 +3,8 @@ name: using-superpowers
 description: Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
 ---
 
+For software changes involving durable state, retries, concurrency, trust boundaries, or ambiguous failure behavior, apply superpowers:correctness-engineering alongside the normal workflow. Use its read-only audit only on explicit request.
+
 <SUBAGENT-STOP>
 If you were dispatched as a subagent to execute a specific task, ignore this skill.
 </SUBAGENT-STOP>

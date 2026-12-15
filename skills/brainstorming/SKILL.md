@@ -3,6 +3,8 @@ name: brainstorming
 description: "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
 ---
 
+For risky software changes use superpowers:correctness-engineering. Include the invariant, a failure scenario and what must stay unchanged in the existing design. Prefer an API that makes the failure impossible.
+
 # Brainstorming
 
 You are very good at building. You build what you believe your human

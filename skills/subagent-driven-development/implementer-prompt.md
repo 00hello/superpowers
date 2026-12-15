@@ -8,6 +8,8 @@ Subagent (general-purpose):
   model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted
          model silently inherits the session's most expensive one]
   prompt: |
+    For risky changes, test the stated invariant against a plausible failure sequence and report unverified assumptions.
+
     You are implementing Task N: [task name]
 
     ## Task Description

@@ -3,6 +3,8 @@ name: writing-plans
 description: Use when you have a spec or requirements for a multi-step task, before touching code
 ---
 
+For risky changes use superpowers:correctness-engineering. Pair each invariant with a counterexample and a check in the relevant task brief. Include external assumptions and how to verify them. For retries check the gap between remote success and local acknowledgement.
+
 # Writing Plans
 
 ## Overview
